@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-teal: #1A9E8F;
+  --color-brand-tealDark: #157F73;
+  --color-brand-dark: #0D1F1E;
+  --color-brand-darkCard: #162A28;
+  --color-brand-light: #EEF2F1;
+  --color-brand-text: #1A2E2C;
+  --color-brand-muted: #6B8A87;
+}
+
+:root {
+  --brand-teal: #1A9E8F;
+  --brand-dark: #0D1F1E;
+  --brand-light: #EEF2F1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+  color: #1A2E2C;
+  background: #ffffff;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-manrope), sans-serif;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
